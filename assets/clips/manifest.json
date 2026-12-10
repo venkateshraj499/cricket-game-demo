@@ -1,0 +1,118 @@
+{
+  "clips": [
+    {
+      "name": "bat_defend_fwd",
+      "order": 900,
+      "label": "Forward defence (from video, test)",
+      "standIn": null,
+      "kind": "swing",
+      "file": "bat_defend_fwd.glb",
+      "fps": 60,
+      "frames": 108,
+      "duration": 1.783,
+      "key": {
+        "name": "contact",
+        "frame": 48,
+        "time": 0.8,
+        "speed": 1.6,
+        "bone": "bat_tip",
+        "marked": true
+      },
+      "feet": {
+        "L": {
+          "slideCm": 0.7,
+          "plantedFrames": 91
+        },
+        "R": {
+          "slideCm": 0.2,
+          "plantedFrames": 86
+        }
+      },
+      "source": {
+        "file": "https://www.pexels.com/video/40799387/",
+        "range": [
+          4.7083,
+          6.4916
+        ],
+        "credit": "Pexels video 40799387",
+        "method": "video: MediaPipe Pose + SAM 2 bat track, fitted in 3D (tools/motion/fit_swing.py, tools/blender/video_clip.py)"
+      }
+    },
+    {
+      "name": "bat_drive_test",
+      "order": 900,
+      "label": "Drive (from video, test)",
+      "standIn": null,
+      "kind": "swing",
+      "file": "bat_drive_test.glb",
+      "fps": 60,
+      "frames": 155,
+      "duration": 2.567,
+      "key": {
+        "name": "contact",
+        "frame": 57,
+        "time": 0.95,
+        "speed": 19.4,
+        "bone": "bat_tip",
+        "marked": true
+      },
+      "feet": {
+        "L": {
+          "slideCm": 0.9,
+          "plantedFrames": 125
+        },
+        "R": {
+          "slideCm": 0.1,
+          "plantedFrames": 155
+        }
+      },
+      "source": {
+        "file": "https://www.pexels.com/video/38997477/",
+        "range": [
+          15.5,
+          18.1
+        ],
+        "credit": "Pexels video 38997477",
+        "method": "video: MediaPipe Pose + SAM 2 bat track, fitted in 3D (tools/motion/fit_swing.py, tools/blender/video_clip.py)"
+      }
+    },
+    {
+      "name": "bat_pull",
+      "order": 900,
+      "label": "Pull (from video, test)",
+      "standIn": null,
+      "kind": "swing",
+      "file": "bat_pull.glb",
+      "fps": 60,
+      "frames": 108,
+      "duration": 1.783,
+      "key": {
+        "name": "contact",
+        "frame": 55,
+        "time": 0.917,
+        "speed": 17,
+        "bone": "bat_tip",
+        "marked": true
+      },
+      "feet": {
+        "L": {
+          "slideCm": 5.1,
+          "plantedFrames": 103
+        },
+        "R": {
+          "slideCm": 0.1,
+          "plantedFrames": 108
+        }
+      },
+      "source": {
+        "file": "https://www.pexels.com/video/40800361/",
+        "range": [
+          22.1667,
+          23.95
+        ],
+        "credit": "Pexels video 40800361",
+        "method": "video: MediaPipe Pose + SAM 2 bat track, fitted in 3D (tools/motion/fit_swing.py, tools/blender/video_clip.py)"
+      }
+    }
+  ]
+}
